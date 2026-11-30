@@ -16987,3 +16987,8 @@
 {"key": "hIMmDjbB-25", "pv": ["c3e2", "d8b6", "e5e6", "c6c5", "e6c4"], "solver_cp": 429, "maia": "e8g8", "maia_drop": 16.4}
 {"key": "hIMmDjbB-28", "pv": ["f6e5", "e1c1", "a8b8", "d1d3", "b8b6"], "solver_cp": 879}
 {"key": "hIMmDjbB-29", "pv": ["e5h5", "e8f8", "e1c1", "d8c7", "d1d3"], "solver_cp": 573, "maia": "f6e5", "maia_drop": 0.1}
+{"key": "7vWR4qR9-63", "pv": ["e4e6", "a7f7", "e6d5", "f7d5", "d1d5"], "solver_cp": 770, "maia": "a7d7", "maia_drop": 0.0}
+{"key": "1NS6JRDl-40", "pv": ["e8e4", "a1e1", "d5c4", "b3c4", "d8e7"], "solver_cp": 626, "maia": "f3f5", "maia_drop": 0.0}
+{"key": "1NS6JRDl-41", "pv": ["b3c4", "d8e7", "e4g3", "c8c4", "g3f5"], "solver_cp": 0}
+{"key": "1NS6JRDl-43", "pv": ["f3f7", "g8h8", "f7c4", "e8e4", "c4d3"], "solver_cp": 664}
+{"key": "1NS6JRDl-52", "pv": ["a3f8", "h2h3", "f8a3", "f1f5", "e4e8"], "solver_cp": 872, "maia": "f1f4", "maia_drop": 1.3}
