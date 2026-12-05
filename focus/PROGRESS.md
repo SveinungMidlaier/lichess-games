@@ -1,6 +1,6 @@
 # Fokusplan – fremdrift
 
-Oppdatert 2026-12-04 06:32. Blitz 3+0, rated, fra 2026-11-15 18:16. Hver blokk = 50 partier med ett fokus.
+Oppdatert 2026-12-05 06:32. Blitz 3+0, rated, fra 2026-11-15 18:16. Hver blokk = 50 partier med ett fokus.
 
 ## Nå: Hanging pieces (blokk 3)
 
