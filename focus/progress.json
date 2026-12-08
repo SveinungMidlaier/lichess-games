@@ -104,21 +104,21 @@
    "focus": "hanging",
    "focus_name": "Hanging pieces",
    "start": "2026-11-29 22:57",
-   "games": 20,
-   "analysed": 20,
+   "games": 33,
+   "analysed": 33,
    "complete": false,
    "from": "2026-11-29",
-   "to": "2026-12-05",
-   "focus_blunders": 6,
-   "focus_blunders_per50": 15.0,
+   "to": "2026-12-07",
+   "focus_blunders": 9,
+   "focus_blunders_per50": 13.6,
    "baseline_per50": 10.2,
    "baseline_sd": 4.3,
-   "points_lost_per50": 5.22,
-   "all_blunders_per_game": 2.75,
+   "points_lost_per50": 5.88,
+   "all_blunders_per_game": 2.58,
    "score_pct": 50.0,
-   "vs_expected": -1.2,
-   "rating_end": 1805,
-   "verdict": "dårligere enn vanlig"
+   "vs_expected": -0.7,
+   "rating_end": 1806,
+   "verdict": "innenfor normal variasjon"
   }
  ]
 }
