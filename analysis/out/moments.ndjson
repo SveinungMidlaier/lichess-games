@@ -17190,3 +17190,25 @@
 {"key": "gMdbuh0t-16", "pv": ["d8d5", "a2a4", "f8d8", "f3e1", "e6f5"], "solver_cp": 253, "maia": "f1e1", "maia_drop": 0.0}
 {"key": "gMdbuh0t-17", "pv": ["b4b5", "c6a5", "f3e5", "a7a6", "b5a6"], "solver_cp": -43}
 {"key": "gMdbuh0t-20", "pv": ["d5f3", "d1f3", "d6b4", "b1d2", "d8d7"], "solver_cp": 348, "maia": "b1d2", "maia_drop": 2.5}
+{"key": "OuhMFfhw-78", "pv": ["b4b3", "f4f7", "g5h6", "f7d7", "b3b2"], "solver_cp": 517}
+{"key": "OuhMFfhw-81", "pv": ["f4f5"], "solver_cp": 3, "maia": "a4b3", "maia_drop": 41.7}
+{"key": "OuhMFfhw-82", "pv": ["a6b6", "h2h4", "g5h5", "f4d4", "b3b2"], "solver_cp": 662}
+{"key": "OuhMFfhw-83", "pv": ["f4b4", "a6a3", "e3e2", "a3a2", "f2f4"], "solver_cp": 0, "maia": "b3b2", "maia_drop": 39.2}
+{"key": "OuhMFfhw-86", "pv": ["a3a4", "h2h4", "g5h5", "b4a4", "b2b1q"], "solver_cp": 709}
+{"key": "OuhMFfhw-87", "pv": ["f2f4"], "solver_cp": 7, "maia": "a3a2", "maia_drop": 44.2}
+{"key": "fRUh5R2e-39", "pv": ["c5b6"], "solver_cp": 353}
+{"key": "fRUh5R2e-46", "pv": ["h4e4"], "solver_cp": -88, "maia": "b1b6", "maia_drop": 0.0}
+{"key": "fRUh5R2e-57", "pv": ["g2g3", "h4g5", "d3a3", "g5e7", "a3e7"], "solver_cp": 683}
+{"key": "fRUh5R2e-58", "pv": ["e4d4"], "solver_cp": 8, "maia": "b1b7", "maia_drop": 0.7}
+{"key": "fRUh5R2e-63", "pv": ["b2d4", "c4d4", "b1b7", "d4c4", "c1c4"], "solver_cp": 0}
+{"key": "fRUh5R2e-93", "pv": ["d8d6"], "solver_cp": 999999998}
+{"key": "zfveY9pd-38", "pv": ["g7g6"], "solver_cp": 142}
+{"key": "zfveY9pd-39", "pv": ["d4e5"], "solver_cp": 155, "maia": "d7f6", "maia_drop": 20.6}
+{"key": "zfveY9pd-46", "pv": ["c8g4"], "solver_cp": -57}
+{"key": "zfveY9pd-48", "pv": ["h4f2", "f3f2", "h8h7", "c3d4", "h6h5"], "solver_cp": 465}
+{"key": "OuhMFfhw-14", "pv": ["a6b5", "e1g1", "b5b4", "c3b5", "e8g8"], "solver_cp": 680}
+{"key": "OuhMFfhw-15", "pv": ["b5c6"], "solver_cp": -131, "maia": "a6b5", "maia_drop": 0.9}
+{"key": "OuhMFfhw-21", "pv": ["c2c4"], "solver_cp": 277, "maia": "b2b5", "maia_drop": 16.3}
+{"key": "OuhMFfhw-22", "pv": ["b5c5"], "solver_cp": -13}
+{"key": "OuhMFfhw-28", "pv": ["d7d6", "f1d1", "f8d8", "a1b1", "f7f6"], "solver_cp": 284}
+{"key": "OuhMFfhw-51", "pv": ["f2f4"], "solver_cp": -114, "maia": "c2d4", "maia_drop": 16.0}
