@@ -125,21 +125,21 @@
    "focus": "king_safety",
    "focus_name": "Mating attacks against you",
    "start": "2026-12-09 19:44",
-   "games": 10,
-   "analysed": 10,
+   "games": 16,
+   "analysed": 16,
    "complete": false,
    "from": "2026-12-09",
-   "to": "2026-12-10",
-   "focus_blunders": 0,
-   "focus_blunders_per50": 0.0,
+   "to": "2026-12-11",
+   "focus_blunders": 2,
+   "focus_blunders_per50": 6.2,
    "baseline_per50": 3.9,
    "baseline_sd": 2.1,
-   "points_lost_per50": 0.0,
-   "all_blunders_per_game": 2.8,
-   "score_pct": 50.0,
-   "vs_expected": -2.2,
-   "rating_end": 1824,
-   "verdict": "klar forbedring"
+   "points_lost_per50": 5.02,
+   "all_blunders_per_game": 3.44,
+   "score_pct": 46.9,
+   "vs_expected": -5.8,
+   "rating_end": 1816,
+   "verdict": "dårligere enn vanlig"
   }
  ]
 }
