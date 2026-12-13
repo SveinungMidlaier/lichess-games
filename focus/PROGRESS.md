@@ -1,13 +1,13 @@
 # Fokusplan – fremdrift
 
-Oppdatert 2026-12-12 06:32. Blitz 3+0, rated, fra 2026-11-15 18:16. Hver blokk = 50 partier med ett fokus.
+Oppdatert 2026-12-13 06:32. Blitz 3+0, rated, fra 2026-11-15 18:16. Hver blokk = 50 partier med ett fokus.
 
 ## Nå: Mating attacks against you (blokk 4)
 
-- Partier i blokken: **16 / 50** (motoranalysert: 16)
-- Bukker i fokuskategorien: **6.2** per 50 partier (utgangspunkt 3.9 ± 2.1)
-- Vurdering: **dårligere enn vanlig**
-- Score 46.9 % (-5.8 mot forventet), rating 1816
+- Partier i blokken: **24 / 50** (motoranalysert: 24)
+- Bukker i fokuskategorien: **4.2** per 50 partier (utgangspunkt 3.9 ± 2.1)
+- Vurdering: **innenfor normal variasjon**
+- Score 52.1 % (+0.4 mot forventet), rating 1828
 
 ## Alle blokker
 
@@ -16,6 +16,6 @@ Oppdatert 2026-12-12 06:32. Blitz 3+0, rated, fra 2026-11-15 18:16. Hver blokk =
 | 1 | Opening, moves 9-12 (mostly Black Sicilian and vs London/Zukertort) | 50 | 17.0 | 21.4 ± 5.2 | trolig bedre | 51.0 % | -0.2 | 1836 |
 | 2 | Allowing forks | 50 | 10.0 | 8.1 ± 2.4 | innenfor normal variasjon | 43.0 % | -8.8 | 1807 |
 | 3 | Hanging pieces | 50 | 10.0 | 10.2 ± 4.3 | innenfor normal variasjon | 54.0 % | +3.0 | 1826 |
-| 4 | Mating attacks against you | 16 | 6.2 | 3.9 ± 2.1 | dårligere enn vanlig | 46.9 % | -5.8 | 1816 |
+| 4 | Mating attacks against you | 24 | 4.2 | 3.9 ± 2.1 | innenfor normal variasjon | 52.1 % | +0.4 | 1828 |
 
 Vurdering: «klar forbedring» = under utgangspunkt − 1,5 standardavvik for 50-partiersblokker; «trolig bedre» = under − 0,5 sd. Tilfeldig variasjon mellom blokker er stor, så se på flere blokker.
