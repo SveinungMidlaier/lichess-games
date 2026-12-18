@@ -17609,3 +17609,28 @@
 {"key": "P3ShYssW-40", "pv": ["c5c4", "d1e2", "e5d3", "f2f4", "a8e8"], "solver_cp": 540, "maia": "b2b4", "maia_drop": 23.5}
 {"key": "tR4WBIuW-27", "pv": ["c1b2", "c8b7", "c3b5", "a6b5", "b2d4"], "solver_cp": 87, "maia": "c8b7", "maia_drop": 2.6}
 {"key": "tR4WBIuW-34", "pv": ["e8g8", "c3e4", "c8c1", "f1c1", "e7f5"], "solver_cp": 296}
+{"key": "lZu2Fl8Y-105", "pv": ["e5g5", "g7f7", "d1d2", "f7e7", "d2d4", "e7e6", "g5e3", "e6f7", "d4d7"], "solver_cp": 999999998}
+{"key": "Dbz2OEjy-16", "pv": ["d5d4", "g4g5", "f6d7", "d1g4", "d4c3"], "solver_cp": 438}
+{"key": "LePCIulU-37", "pv": ["f4e6", "c7c6", "e6g7", "e8d8", "h1h8"], "solver_cp": 771, "maia": "e8c8", "maia_drop": 35.1}
+{"key": "zcfcr42y-41", "pv": ["e4f5", "d8d7", "f5g6", "e6e5", "a1e1"], "solver_cp": 663, "maia": "a8c8", "maia_drop": 29.7}
+{"key": "zcfcr42y-44", "pv": ["d8d7"], "solver_cp": -142}
+{"key": "zcfcr42y-51", "pv": ["f6f8"], "solver_cp": 999999998, "maia": "d5f7", "maia_drop": 0.6}
+{"key": "zcfcr42y-52", "pv": ["d5f7"], "solver_cp": -282}
+{"key": "zcfcr42y-56", "pv": ["d7e7"], "solver_cp": -13}
+{"key": "zcfcr42y-62", "pv": ["a7d4"], "solver_cp": 213}
+{"key": "zcfcr42y-63", "pv": ["d2c2"], "solver_cp": -40, "maia": "d3c2", "maia_drop": 16.9}
+{"key": "zcfcr42y-65", "pv": ["c2e2", "d4d8", "h6g5", "a7d4", "g5d8"], "solver_cp": 698, "maia": "a7d4", "maia_drop": 2.9}
+{"key": "zcfcr42y-66", "pv": ["a7b8", "e5e1", "b8g3", "h6e3", "f7d5"], "solver_cp": 17}
+{"key": "zcfcr42y-74", "pv": ["g8g7", "f3f4", "d6f4", "c4f4", "b8f4"], "solver_cp": 214}
+{"key": "zcfcr42y-78", "pv": ["f4c7", "c4c7", "b8c7", "g2g4", "c7b6"], "solver_cp": 930}
+{"key": "CBbJ40MQ-25", "pv": ["d1a4", "h8e8", "b2b4", "g4f3", "d2f3"], "solver_cp": 441}
+{"key": "CBbJ40MQ-29", "pv": ["f3e5", "e8e5", "e1e5", "g4e6", "e5e1"], "solver_cp": 594}
+{"key": "aqGUK9Vb-40", "pv": ["g7h6", "d2h6", "g6g5", "c3a4", "c5a4"], "solver_cp": 0, "maia": "e3h6", "maia_drop": 21.9}
+{"key": "aqGUK9Vb-42", "pv": ["g7h6", "f2f4", "f6g5", "f4g5", "h6g7"], "solver_cp": 540, "maia": "h6g7", "maia_drop": 0.0}
+{"key": "lZu2Fl8Y-19", "pv": ["c4c5"], "solver_cp": 282}
+{"key": "lZu2Fl8Y-20", "pv": ["d6b4", "d1b3", "d8a5", "a1c1", "e7d5"], "solver_cp": 407, "maia": "h4f6", "maia_drop": 27.2}
+{"key": "lZu2Fl8Y-21", "pv": ["a1b1"], "solver_cp": -52}
+{"key": "lZu2Fl8Y-41", "pv": ["b3d4", "b6d4", "c3b3", "a8b8", "f3b7"], "solver_cp": 745}
+{"key": "lZu2Fl8Y-96", "pv": ["h6f4"], "solver_cp": -6, "maia": "f7d5", "maia_drop": 42.7}
+{"key": "lZu2Fl8Y-97", "pv": ["d1f1", "g7h7", "e5f6", "h6g7", "f6e7"], "solver_cp": 1398}
+{"key": "lZu2Fl8Y-104", "pv": ["h6f4"], "solver_cp": -13, "maia": "g2g4", "maia_drop": 46.5}
