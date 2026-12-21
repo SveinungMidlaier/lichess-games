@@ -17636,3 +17636,15 @@
 {"key": "lZu2Fl8Y-104", "pv": ["h6f4"], "solver_cp": -13, "maia": "g2g4", "maia_drop": 46.5}
 {"key": "kLaJ7ezX-9", "pv": ["d1a4", "b8c6", "a4e4", "d8d7", "d2d4"], "solver_cp": 701, "maia": "f6d5", "maia_drop": 6.0}
 {"key": "nEHMn2aT-15", "pv": ["c6d4", "b5b4", "c3a4", "c5a7", "c1e3"], "solver_cp": 702, "maia": "d8b6", "maia_drop": 20.6}
+{"key": "2pWNOpGY-72", "pv": ["b4f4"], "solver_cp": -198, "maia": "d5d3", "maia_drop": 44.9}
+{"key": "2pWNOpGY-75", "pv": ["d3f3", "f4f6", "f3f6", "g6f6", "d5b7"], "solver_cp": 957}
+{"key": "2pWNOpGY-84", "pv": ["e5d5"], "solver_cp": -14, "maia": "d6d7", "maia_drop": 25.5}
+{"key": "2pWNOpGY-87", "pv": ["g2g4", "h5h4", "c6h6"], "solver_cp": 999999998}
+{"key": "2pWNOpGY-23", "pv": ["g5f6", "g7f6", "d1f3", "c5d4", "a1c1"], "solver_cp": 287}
+{"key": "2pWNOpGY-24", "pv": ["f6e8"], "solver_cp": -27, "maia": "g5f6", "maia_drop": 0.0}
+{"key": "2pWNOpGY-25", "pv": ["h2h3", "g4f2", "f1f2", "f7f5", "d1c2"], "solver_cp": 148}
+{"key": "2pWNOpGY-26", "pv": ["c5d4"], "solver_cp": -16, "maia": "h2h3", "maia_drop": 4.4}
+{"key": "2pWNOpGY-28", "pv": ["f7f5"], "solver_cp": 37, "maia": "h2h3", "maia_drop": 1.9}
+{"key": "2pWNOpGY-54", "pv": ["e4e3"], "solver_cp": 430, "maia": "d5d6", "maia_drop": 8.7}
+{"key": "2pWNOpGY-55", "pv": ["d5d6"], "solver_cp": 66}
+{"key": "2pWNOpGY-65", "pv": ["e2e6", "g6h7", "f2f7", "h7h8", "e6h6", "h8g8", "h6h7"], "solver_cp": 999999998}
