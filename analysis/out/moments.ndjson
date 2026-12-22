@@ -17648,3 +17648,7 @@
 {"key": "2pWNOpGY-54", "pv": ["e4e3"], "solver_cp": 430, "maia": "d5d6", "maia_drop": 8.7}
 {"key": "2pWNOpGY-55", "pv": ["d5d6"], "solver_cp": 66}
 {"key": "2pWNOpGY-65", "pv": ["e2e6", "g6h7", "f2f7", "h7h8", "e6h6", "h8g8", "h6h7"], "solver_cp": 999999998}
+{"key": "i8rl4fnz-21", "pv": ["b1c3"], "solver_cp": 137, "maia": "d7d5", "maia_drop": 0.0}
+{"key": "i8rl4fnz-37", "pv": ["d5a8", "f6g5", "e3f2", "g5f4", "f5f6"], "solver_cp": 625, "maia": "a8c8", "maia_drop": 7.1}
+{"key": "i8rl4fnz-38", "pv": ["a8a5"], "solver_cp": -63}
+{"key": "i8rl4fnz-41", "pv": ["d5a8", "c8a8", "c2c3", "f6g5", "e3g5"], "solver_cp": 653, "maia": "a8a3", "maia_drop": 0.1}
