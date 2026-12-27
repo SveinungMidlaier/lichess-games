@@ -1,13 +1,13 @@
 # Fokusplan – fremdrift
 
-Oppdatert 2026-12-25 19:37. Blitz 3+0, rated, fra 2026-11-15 18:16. Hver blokk = 50 partier med ett fokus.
+Oppdatert 2026-12-27 06:32. Blitz 3+0, rated, fra 2026-11-15 18:16. Hver blokk = 50 partier med ett fokus.
 
 ## Nå: Opening, moves 9-12 (mostly Black Sicilian and vs London/Zukertort) (blokk 5)
 
-- Partier i blokken: **21 / 50** (motoranalysert: 21)
-- Bukker i fokuskategorien: **14.3** per 50 partier (utgangspunkt 21.4 ± 5.2)
+- Partier i blokken: **25 / 50** (motoranalysert: 25)
+- Bukker i fokuskategorien: **14.0** per 50 partier (utgangspunkt 21.4 ± 5.2)
 - Vurdering: **trolig bedre**
-- Score 33.3 % (-18.9 mot forventet), rating 1796
+- Score 32.0 % (-20.0 mot forventet), rating 1785
 
 ## Alle blokker
 
@@ -17,6 +17,6 @@ Oppdatert 2026-12-25 19:37. Blitz 3+0, rated, fra 2026-11-15 18:16. Hver blokk =
 | 2 | Allowing forks | 50 | 10.0 | 8.1 ± 2.4 | innenfor normal variasjon | 43.0 % | -8.8 | 1807 |
 | 3 | Hanging pieces | 50 | 10.0 | 10.2 ± 4.3 | innenfor normal variasjon | 54.0 % | +3.0 | 1826 |
 | 4 | Mating attacks against you | 50 | 3.0 | 3.9 ± 2.1 | innenfor normal variasjon | 54.0 % | +2.3 | 1842 |
-| 5 | Opening, moves 9-12 (mostly Black Sicilian and vs London/Zukertort) | 21 | 14.3 | 21.4 ± 5.2 | trolig bedre | 33.3 % | -18.9 | 1796 |
+| 5 | Opening, moves 9-12 (mostly Black Sicilian and vs London/Zukertort) | 25 | 14.0 | 21.4 ± 5.2 | trolig bedre | 32.0 % | -20.0 | 1785 |
 
 Vurdering: «klar forbedring» = under utgangspunkt − 1,5 standardavvik for 50-partiersblokker; «trolig bedre» = under − 0,5 sd. Tilfeldig variasjon mellom blokker er stor, så se på flere blokker.
